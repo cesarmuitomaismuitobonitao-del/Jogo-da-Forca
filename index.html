@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Jogo da Forca</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<h1>Jogo da Forca</h1>
+	<p id="dica"></p>
+	<canvas id="forca" width="200px" height="250"></canvas>
+
+	<div id="word"></div>
+
+	<p class="info">Letras erradas: <span id="wrong-letters"></span></p>
+	<p class="info">Tentativas restantes: <span id="tentativas">0</span></p>
+	<p class="info">pontuação: <span id="pontos">0</span></p>
+	<p id="mensagem"></p>
+
+<div id="keyboard"></div>
+	
+
+	<button id="restart" onclick="startGame()">Reiniciar</button>
+
+	<script src="main.js"></script>
+</body>
+</html>
